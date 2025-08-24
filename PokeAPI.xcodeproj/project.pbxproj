@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		89BD649C2D309727004DE351 /* PokeAPIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD649B2D309727004DE351 /* PokeAPIApp.swift */; };
+		89BD649E2D309727004DE351 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD649D2D309727004DE351 /* ContentView.swift */; };
+		89BD64A02D30972A004DE351 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89BD649F2D30972A004DE351 /* Assets.xcassets */; };
+		89BD64A32D30972A004DE351 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89BD64A22D30972A004DE351 /* Preview Assets.xcassets */; };
+		89BD64B02D309827004DE351 /* ListPokemonsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64AF2D309827004DE351 /* ListPokemonsModel.swift */; };
+		89BD64B22D3098B2004DE351 /* NamesPokemon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64B12D3098B2004DE351 /* NamesPokemon.swift */; };
+		89BD64BC2D3180CA004DE351 /* InfoPokemonModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64BB2D3180CA004DE351 /* InfoPokemonModel.swift */; };
+		89BD64BE2D3183BF004DE351 /* InfoPokemonUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64BD2D3183BF004DE351 /* InfoPokemonUIView.swift */; };
+		89BD64C02D318872004DE351 /* HomeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64BF2D318872004DE351 /* HomeInteractor.swift */; };
+		89BD64C22D318884004DE351 /* HomePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64C12D318884004DE351 /* HomePresenter.swift */; };
+		89BD64C42D31889F004DE351 /* HomeRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64C32D31889F004DE351 /* HomeRouter.swift */; };
+		89BD64C62D31A1DD004DE351 /* InfoInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64C52D31A1DD004DE351 /* InfoInteractor.swift */; };
+		89BD64C82D31A1EE004DE351 /* InfoPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64C72D31A1EE004DE351 /* InfoPresenter.swift */; };
+		89BD64CA2D31A1FA004DE351 /* InfoRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BD64C92D31A1FA004DE351 /* InfoRouter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		89BD64982D309727004DE351 /* PokeAPI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokeAPI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		89BD649B2D309727004DE351 /* PokeAPIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokeAPIApp.swift; sourceTree = "<group>"; };
+		89BD649D2D309727004DE351 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		89BD649F2D30972A004DE351 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		89BD64A22D30972A004DE351 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		89BD64AF2D309827004DE351 /* ListPokemonsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListPokemonsModel.swift; sourceTree = "<group>"; };
+		89BD64B12D3098B2004DE351 /* NamesPokemon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamesPokemon.swift; sourceTree = "<group>"; };
+		89BD64BB2D3180CA004DE351 /* InfoPokemonModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPokemonModel.swift; sourceTree = "<group>"; };
+		89BD64BD2D3183BF004DE351 /* InfoPokemonUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPokemonUIView.swift; sourceTree = "<group>"; };
+		89BD64BF2D318872004DE351 /* HomeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInteractor.swift; sourceTree = "<group>"; };
+		89BD64C12D318884004DE351 /* HomePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenter.swift; sourceTree = "<group>"; };
+		89BD64C32D31889F004DE351 /* HomeRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeRouter.swift; sourceTree = "<group>"; };
+		89BD64C52D31A1DD004DE351 /* InfoInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoInteractor.swift; sourceTree = "<group>"; };
+		89BD64C72D31A1EE004DE351 /* InfoPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPresenter.swift; sourceTree = "<group>"; };
+		89BD64C92D31A1FA004DE351 /* InfoRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoRouter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		89BD64952D309727004DE351 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		89BD648F2D309727004DE351 = {
+			isa = PBXGroup;
+			children = (
+				89BD649A2D309727004DE351 /* PokeAPI */,
+				89BD64992D309727004DE351 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		89BD64992D309727004DE351 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64982D309727004DE351 /* PokeAPI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89BD649A2D309727004DE351 /* PokeAPI */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64B32D317F9D004DE351 /* InfoPokemon */,
+				89BD64A92D309743004DE351 /* HomePokemons */,
+				89BD649B2D309727004DE351 /* PokeAPIApp.swift */,
+				89BD649F2D30972A004DE351 /* Assets.xcassets */,
+				89BD64A12D30972A004DE351 /* Preview Content */,
+			);
+			path = PokeAPI;
+			sourceTree = "<group>";
+		};
+		89BD64A12D30972A004DE351 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64A22D30972A004DE351 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		89BD64A92D309743004DE351 /* HomePokemons */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64AE2D3097A1004DE351 /* Router */,
+				89BD64AD2D309799004DE351 /* Entity */,
+				89BD64AC2D309791004DE351 /* Presenter */,
+				89BD64AB2D30978A004DE351 /* Interactor */,
+				89BD64AA2D309782004DE351 /* View */,
+			);
+			path = HomePokemons;
+			sourceTree = "<group>";
+		};
+		89BD64AA2D309782004DE351 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				89BD649D2D309727004DE351 /* ContentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		89BD64AB2D30978A004DE351 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64BF2D318872004DE351 /* HomeInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		89BD64AC2D309791004DE351 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64C12D318884004DE351 /* HomePresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		89BD64AD2D309799004DE351 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64AF2D309827004DE351 /* ListPokemonsModel.swift */,
+				89BD64B12D3098B2004DE351 /* NamesPokemon.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		89BD64AE2D3097A1004DE351 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64C32D31889F004DE351 /* HomeRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		89BD64B32D317F9D004DE351 /* InfoPokemon */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64B82D317FF4004DE351 /* View */,
+				89BD64B72D317FEA004DE351 /* Interactor */,
+				89BD64B62D317FD6004DE351 /* Presenter */,
+				89BD64B52D317FCD004DE351 /* Entity */,
+				89BD64B42D317FC7004DE351 /* Router */,
+			);
+			path = InfoPokemon;
+			sourceTree = "<group>";
+		};
+		89BD64B42D317FC7004DE351 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64C92D31A1FA004DE351 /* InfoRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		89BD64B52D317FCD004DE351 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64BB2D3180CA004DE351 /* InfoPokemonModel.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		89BD64B62D317FD6004DE351 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64C72D31A1EE004DE351 /* InfoPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		89BD64B72D317FEA004DE351 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64C52D31A1DD004DE351 /* InfoInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		89BD64B82D317FF4004DE351 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				89BD64BD2D3183BF004DE351 /* InfoPokemonUIView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89BD64972D309727004DE351 /* PokeAPI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89BD64A62D30972A004DE351 /* Build configuration list for PBXNativeTarget "PokeAPI" */;
+			buildPhases = (
+				89BD64942D309727004DE351 /* Sources */,
+				89BD64952D309727004DE351 /* Frameworks */,
+				89BD64962D309727004DE351 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PokeAPI;
+			productName = PokeAPI;
+			productReference = 89BD64982D309727004DE351 /* PokeAPI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89BD64902D309727004DE351 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					89BD64972D309727004DE351 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 89BD64932D309727004DE351 /* Build configuration list for PBXProject "PokeAPI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 89BD648F2D309727004DE351;
+			productRefGroup = 89BD64992D309727004DE351 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89BD64972D309727004DE351 /* PokeAPI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		89BD64962D309727004DE351 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89BD64A32D30972A004DE351 /* Preview Assets.xcassets in Resources */,
+				89BD64A02D30972A004DE351 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		89BD64942D309727004DE351 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89BD649E2D309727004DE351 /* ContentView.swift in Sources */,
+				89BD649C2D309727004DE351 /* PokeAPIApp.swift in Sources */,
+				89BD64B22D3098B2004DE351 /* NamesPokemon.swift in Sources */,
+				89BD64B02D309827004DE351 /* ListPokemonsModel.swift in Sources */,
+				89BD64BC2D3180CA004DE351 /* InfoPokemonModel.swift in Sources */,
+				89BD64BE2D3183BF004DE351 /* InfoPokemonUIView.swift in Sources */,
+				89BD64C02D318872004DE351 /* HomeInteractor.swift in Sources */,
+				89BD64C42D31889F004DE351 /* HomeRouter.swift in Sources */,
+				89BD64CA2D31A1FA004DE351 /* InfoRouter.swift in Sources */,
+				89BD64C82D31A1EE004DE351 /* InfoPresenter.swift in Sources */,
+				89BD64C62D31A1DD004DE351 /* InfoInteractor.swift in Sources */,
+				89BD64C22D318884004DE351 /* HomePresenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		89BD64A42D30972A004DE351 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		89BD64A52D30972A004DE351 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		89BD64A72D30972A004DE351 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PokeAPI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = luis.PokeAPI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89BD64A82D30972A004DE351 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PokeAPI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = luis.PokeAPI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		89BD64932D309727004DE351 /* Build configuration list for PBXProject "PokeAPI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89BD64A42D30972A004DE351 /* Debug */,
+				89BD64A52D30972A004DE351 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89BD64A62D30972A004DE351 /* Build configuration list for PBXNativeTarget "PokeAPI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89BD64A72D30972A004DE351 /* Debug */,
+				89BD64A82D30972A004DE351 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 89BD64902D309727004DE351 /* Project object */;
+}
